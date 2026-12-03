@@ -8,3 +8,4 @@ Team Members:
 2. Student 1 - Developer
 3. Student 2 - Tester
 4. Student 3 - Documentation
+5. student 4 - attendance
