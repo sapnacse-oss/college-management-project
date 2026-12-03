@@ -1,1 +1,10 @@
 college management project initialisation
+College Management System
+
+Developed by Team CSE.
+
+Team Members:
+1. Sapna - Team Leader
+2. Student 1 - Developer
+3. Student 2 - Tester
+4. Student 3 - Documentation
